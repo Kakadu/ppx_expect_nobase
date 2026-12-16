@@ -1,3 +1,7 @@
+## Release 0.17.3.3
+
+* support OCaml 5.6 (change upper bound)
+
 ## Release 0.17.3.2
 
 * Remove dependecy on opam-core
