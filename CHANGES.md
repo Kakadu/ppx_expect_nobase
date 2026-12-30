@@ -1,3 +1,11 @@
+## Unreleased
+
+* Fix dependency cycle when ppxlib is vendored in the same dune
+  workspace: drop the [version_check] executable and the
+  [fake_lt38]/[fake_ge38] [enabled_if] selection, and implement
+  [Test_select.value_binding] in a way that works with both old
+  and new ppxlib. This also drops the [dune-build-info] dependency.
+
 ## Release 0.17.3.3
 
 * support OCaml 5.6 (change upper bound)
